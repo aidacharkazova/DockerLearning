@@ -1,0 +1,21 @@
+# Exclude local build artifacts (we'll build fresh in Docker)
+build
+.gradle
+
+# IDE files
+.idea
+*.iml
+.vscode
+
+# Version control
+.git
+.gitignore
+
+# Documentation
+README.md
+HELP.md
+
+# Test files (optional - can include if you want to run tests in Docker)
+# src/test
+
+
